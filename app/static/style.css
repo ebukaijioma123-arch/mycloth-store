@@ -1,0 +1,169 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', sans-serif; 
+    scroll-behavior: smooth; 
+}
+
+body {
+    background: #000; /* ALL BLACK BACKGROUND */
+    color: #FFD700; /* MAIN WRITING = YELLOW */
+}
+
+/* NAVBAR */
+.navbar {
+    background: #000;
+    border-bottom: 2px solid #FFD700;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+.logo { font-size: 28px; font-weight: 900; color: #FFD700; }
+.nav-links { display: flex; list-style: none; gap: 30px; }
+.nav-links a { 
+    color: #FFD700; /* Yellow links */
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 17px;
+}
+.nav-links a:hover { 
+    color: #00E676; /* Nice Green on hover */
+}
+
+/* HERO */
+.hero {
+    background: #000;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero-content h1 { 
+    font-size: 60px; 
+    color: #FFD700; /* Yellow */
+    text-shadow: 0 0 15px #FFD700;
+}
+.hero-content p { 
+    font-size: 22px; 
+    color: #FFFFFF; /* White for subtext = nice contrast */
+    margin: 15px 0 25px;
+}
+.btn { 
+    background: #FFD700; /* Yellow button */
+    color: #000; /* Black text */
+    padding: 16px 40px; 
+    border-radius: 30px; 
+    text-decoration: none; 
+    font-weight: 900; 
+    font-size: 18px;
+    border: none;
+}
+.btn:hover { 
+    background: #00E676; /* Nice Green hover */
+    color: #000;
+}
+
+/* SECTIONS */
+.about, .products, .contact { 
+    padding: 80px 5%; 
+    background: #000; 
+}
+h2 { 
+    color: #FFD700; /* Yellow headings */
+    text-align: center; 
+    font-size: 38px; 
+    margin-bottom: 30px; 
+}
+p { color: #E0E0E0; font-size: 17px; } /* Light grey for normal paragraphs = easier to read */
+
+/* PRODUCTS */
+.product-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px; 
+    max-width: 1300px; 
+    margin: auto; 
+}
+.product {
+    background: #111; /* Dark grey card */
+    border: 2px solid #333;
+    border-radius: 15px;
+    padding: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+.product:hover { 
+    border-color: #FFD700; 
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.4); /* Yellow glow */
+}
+.product img { 
+    width: 48%; 
+    height: 210px; 
+    object-fit: cover; 
+    border-radius: 10px; 
+    border: 1px solid #333;
+}
+.product h3 { 
+    margin: 12px 0; 
+    font-size: 20px; 
+    color: #FFD700; /* Yellow product name */
+}
+.price { 
+    color: #00E676; /* Nice Green for price */
+    font-size: 23px; 
+    font-weight: 900; 
+    margin-bottom: 12px; 
+}
+.product button { 
+    width: 100%; 
+    background: #25D366; /* WhatsApp Green */
+    color: #FFFFFF; /* White text */
+    border: none; 
+    padding: 13px; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-weight: 900; 
+    font-size: 16px;
+}
+.product button:hover { 
+    background: #FFD700; 
+    color: #000;
+}
+
+/* CONTACT */
+.contact form { 
+    max-width: 550px; 
+    margin: 20px auto; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 16px; 
+}
+.contact input, .contact textarea { 
+    background: #111; 
+    border: 2px solid #FFD700; /* Yellow border */
+    color: #FFD700; /* Yellow input text */
+    padding: 14px; 
+    border-radius: 8px; 
+    font-size: 16px;
+}
+.contact input::placeholder { color: #FFD700; opacity: 0.5; }
+.contact button { 
+    background: #FFD700; /* Yellow */
+    color: #000; /* Black text */
+    font-weight: 900;
+}
+.contact-info p { color: #00E676; margin-top: 10px; font-weight: bold; } /* Green info */
+
+footer { 
+    background: #000; 
+    border-top: 2px solid #FFD700; 
+    color: #FFD700; /* Yellow footer text */
+    text-align: center; 
+    padding: 25px; 
+    font-weight: bold;
+}

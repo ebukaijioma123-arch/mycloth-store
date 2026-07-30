@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCloth Be Elkanah | Trendy & Affordable Clothing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">MyCloth By Elkanah</div>
+        <nav class="nav-menu">
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Background -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to MyCloth</h1>
+            <p>Trendy & Affordable Clothing for Everyone</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We sell quality caps, jerseys, boxers, singlets and more. Fast delivery in Plateau State and nationwide.</p>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2>Our Collection</h2>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16599.jpg" alt="Cap">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16600.jpg" alt="Cap">
+                <h3>P Cap</h3>
+                <p class="price">₦4,500</p>
+                <button onclick="orderProduct('Premium Cap', 4500)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16588.jpg" alt="Cap">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16589.jpg" alt="Cap">
+                <h3> Cap</h3>
+                <p class="price">₦3,500</p>
+                <button onclick="orderProduct('Classic Cap', 3500)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16563.jpg" alt="Boxers">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16564.jpg" alt="Boxers">
+                <h3>3 in 1 Condom Boxers</h3>
+                <p class="price">₦4,500</p>
+                <button onclick="orderProduct('3 in 1 Condom Boxers', 4500)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16567.jpg" alt="Boxers">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16570.jpg" alt="Boxers">
+                <h3>3 in 1 Condom Boxers</h3>
+                <p class="price">₦4,500</p>
+                <button onclick="orderProduct('3 in 1 Condom Boxers', 4500)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16568.jpg" alt="Short Trousers">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16569.jpg" alt="Short Trousers">
+                <h3>Short Trousers</h3>
+                <p class="price">₦4,000</p>
+                <button onclick="orderProduct('Short Trousers', 4000)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16571.jpg" alt="Boxers">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16572.jpg" alt="Boxers">
+                <h3>3 in 1 Banana Boxers</h3>
+                <p class="price">₦5,000</p>
+                <button onclick="orderProduct('3 in 1 Banana Boxers', 5000)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16573.jpg" alt="Armless">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16574.jpg" alt="Armless">
+                <h3>Armless</h3>
+                <p class="price">₦5,000</p>
+                <button onclick="orderProduct('Armless', 5000)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16575.jpg" alt="Jersey">
+                <h3>Football Jersey</h3>
+                <p class="price">₦5,000</p>
+                <button onclick="orderProduct('Football Jersey', 5000)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16606.jpg" alt="Cap">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16605.jpg" alt="Cap">
+                <h3>Cap</h3>
+                <p class="price">₦4,000</p>
+                <button onclick="orderProduct('Cap', 4000)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16592.jpg" alt="P Cap">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16593.jpg" alt="P Cap">
+                <h3>P Cap</h3>
+                <p class="price">₦4,500</p>
+                <button onclick="orderProduct('P Cap', 4500)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16602.jpg" alt="Singlet">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16604.jpg" alt="Singlet">
+                <h3>4 in 1 Boys Singlet</h3>
+                <p class="price">₦5,000</p>
+                <button onclick="orderProduct('4 in 1 Boys Singlet', 5000)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16560.jpg" alt="Glove">
+                <img src="c:\Users\HP PC\Pictures\Camera Roll\16561.jpg" alt="Glove">
+                <h3>Hand Glove</h3>
+                <p class="price">₦1,800</p>
+                <button onclick="orderProduct('Hand Glove', 1800)">Order on WhatsApp</button>
+            </div>
+
+            <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784631109683.jpg" alt="Glove">
+                <h3>Cap</h3>
+                <p class="price">₦4.500</p>
+                <button onclick="orderProduct('Cap', 4500)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784631116197.jpg" alt="Glove">
+                <h3>Cap</h3>
+                <p class="price">₦4.500</p>
+                <button onclick="orderProduct('Cap',4,500)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784631121184.jpg" alt="Glove">
+                <h3>Cap</h3>
+                <p class="price">₦4,500</p>
+                <button onclick="orderProduct('Cap',4,500 )">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784631127985.jpg" alt="Glove">
+                <h3>Hand Glove</h3>
+                <p class="price">₦4,500</p>
+                <button onclick="orderProduct('Cap', 4500)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784631133274.jpg" alt="Glove">
+                <h3>Cap</h3>
+                <p class="price">₦4000</p>
+                <button onclick="orderProduct('Cap', 4000)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784631138182.jpg" alt="Glove">
+                <h3>Condom Cap</h3>
+                <p class="price">₦2500</p>
+                <button onclick="orderProduct('Condom cap', 2500)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784878571916.jpg" alt="Glove">
+                <h3></h3>
+                <p class="price">₦3500</p>
+                <button onclick="orderProduct('cap', 3500)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784878586392.jpg" alt="Glove">
+                <h3>cap</h3>
+                <p class="price">₦4000</p>
+                </p>
+                <button onclick="orderProduct('cap', 4000)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784878593403.jpg" alt="Glove">
+                <h3>fooball jerseys</h3>
+                <p class="price">₦5000</p>
+                <button onclick="orderProduct('fooball jerseys', 5000)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784878618765.jpg" alt="Glove">
+                <h3>condom boxers</h3>
+                <p class="price">₦4000</p>
+                <button onclick="orderProduct('Condom boxers', 4000)">Order on WhatsApp</button>
+            </div>
+
+        <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784878625045.jpg" alt="Glove">
+                <h3>condom boxers</h3>
+                <p class="price">#4000</p>
+                <button onclick="orderProduct('condom', 4000)">Order on WhatsApp</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\HP PC\Desktop\p  c\1784878631075.jpg" alt="Glove">
+                <h3>condom boxers</h3>
+                <p class="price">#4000</p>
+                <button onclick="orderProduct('condom', 4000)">Order on WhatsApp</button>
+            </div>
+
+        </div>
+
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions about our clothes? Message us!</p>
+       
+       <form id="contactform">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <input type="tel" id="phone" placeholder="Your WhatsApp Number">
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+       </form>
+
+       <p id="formstatus"></p>
+       <div class="contact-info">
+        <p>📱 WhatsApp: 09017938188</p>
+        <p>📍 Location: Plateau State, Nigeria</p>
+       </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 MyCloth Store. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
