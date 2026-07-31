@@ -38,3 +38,10 @@ def _register_frontend_route(app):
     @app.route("/")
     def index():
         return app.send_static_file("index.html")
+
+def _register_blueprints(app):
+    from app.routes.auth import auth_bp
+    from app.routes.products import products_bp
+
+    app.register_blueprint(auth_bp)
+    app.register_blueprint(products_bp)
