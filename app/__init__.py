@@ -29,8 +29,8 @@ def _init_extensions(app):
 
 
 def _register_blueprints(app):
-    # Feature blueprints (auth, products, etc.) will be added here in later milestones.
-    pass
+    from app.routes.auth import auth_bp
+    app.register_blueprint(auth_bp)
 
 
 def _register_frontend_route(app):
