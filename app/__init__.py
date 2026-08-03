@@ -42,6 +42,8 @@ def _register_frontend_route(app):
 def _register_blueprints(app):
     from app.routes.auth import auth_bp
     from app.routes.products import products_bp
+    from app.routes.contact import contact_bp
 
     app.register_blueprint(auth_bp)
     app.register_blueprint(products_bp)
+    app.register_blueprint(contact_bp)
