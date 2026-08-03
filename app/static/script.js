@@ -1,9 +1,7 @@
-const MY_WHATSAPP = "2349017938188"; // YOUR NUMBER
 const API_BASE_URL = ""; // same-origin, since Flask serves both frontend and API
 
-function orderProduct(name, price) {
-  const message = `Hello MyCloth! 👋\n\nI want to order:\n*${name}*\nPrice: ₦${price.toLocaleString()}`;
-  window.open(`https://wa.me/${MY_WHATSAPP}?text=${encodeURIComponent(message)}`, '_blank');
+function orderProduct(jumiaUrl) {
+  window.open(jumiaUrl, '_blank');
 }
 
 function buildProductCard(product) {
@@ -18,14 +16,18 @@ function buildProductCard(product) {
     ${image}
     <h3>${product.name}</h3>
     <p class="price">₦${product.price.toLocaleString()}</p>
-    <button data-name="${product.name}" data-price="${product.price}">
-      Order on WhatsApp
+    <button data-jumia-url="${product.jumia_url || ''}">
+      Order on Jumia
     </button>
   `;
 
   card.querySelector('button').addEventListener('click', (e) => {
-    const { name, price } = e.target.dataset;
-    orderProduct(name, Number(price));
+    const jumiaUrl = e.target.dataset.jumiaUrl;
+    if (jumiaUrl) {
+      orderProduct(jumiaUrl);
+    } else {
+      alert('This product is not yet available on Jumia.');
+    }
   });
 
   return card;
@@ -38,7 +40,7 @@ async function loadProducts() {
     if (!response.ok) throw new Error('Failed to load products');
 
     const products = await response.json();
-    grid.innerHTML = ''; // clear any placeholder content
+    grid.innerHTML = '';
 
     products.forEach((product) => {
       grid.appendChild(buildProductCard(product));
