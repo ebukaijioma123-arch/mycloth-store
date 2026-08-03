@@ -3,7 +3,7 @@ from app.extensions import db
 
 
 class Product(db.Model):
-    """Represents a single item for sale in the store."""
+    """Represents a single item for sale, linking out to its Jumia listing."""
 
     __tablename__ = "products"
 
@@ -14,6 +14,7 @@ class Product(db.Model):
     image_filename = db.Column(db.String(255), nullable=True)
     description = db.Column(db.Text, nullable=True)
     stock_quantity = db.Column(db.Integer, nullable=False, default=0)
+    jumia_url = db.Column(db.String(500), nullable=True)
     is_active = db.Column(db.Boolean, nullable=False, default=True)
     created_at = db.Column(
         db.DateTime, nullable=False, default=lambda: datetime.now(timezone.utc)
@@ -30,6 +31,7 @@ class Product(db.Model):
             else None,
             "description": self.description,
             "stock_quantity": self.stock_quantity,
+            "jumia_url": self.jumia_url,
         }
 
     def __repr__(self) -> str:

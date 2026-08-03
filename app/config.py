@@ -1,8 +1,10 @@
 import os
 from datetime import timedelta
+from dotenv import load_dotenv
+
+load_dotenv()
 
 basedir = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
-
 
 class Config:
     """Base configuration shared by all environments."""

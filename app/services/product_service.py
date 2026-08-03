@@ -49,6 +49,7 @@ def create_product(data: dict) -> Product:
         image_filename=data.get("image_filename"),
         description=data.get("description"),
         stock_quantity=int(data.get("stock_quantity", 0)),
+        jumia_url=data.get("jumia_url"),
     )
     db.session.add(product)
     db.session.commit()
@@ -58,6 +59,8 @@ def create_product(data: dict) -> Product:
 def update_product(product_id: int, data: dict) -> Product:
     """Update an existing product's fields."""
     product = Product.query.get(product_id)
+    if "jumia_url" in data:
+        product.jumia_url = data["jumia_url"]
     if not product:
         raise ProductError("Product not found.", status_code=404)
 
